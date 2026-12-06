@@ -1,10 +1,11 @@
 # asm_calc
 
-This is a training project that I made, so it could probably be written a lot better. I did not use AI
-
+This is a training project that I made, so it could probably be written a lot better. I did not use AI.
 It uses precedence climbing to parse the expression
 
-## Assembly
+I think it's really fun to program in assembly, and it makes me appreciate what programming languages like C brings to the table.
+
+## Assembling it
 
 ```
 as -o calc.o calc.s # assemble
