@@ -1,7 +1,7 @@
 # asm_calc
 
 This is a training project that I made, so it could probably be written a lot better. I did not use AI.
-It uses precedence climbing to parse the expression
+It uses precedence climbing to parse the expression. I couldn't add the full git history, because I originally wrote this in a repo with my solutions to pwn.college challenges, and I don't want to publish those.
 
 I think it's really fun to program in assembly, and it makes me appreciate what programming languages like C brings to the table.
 
