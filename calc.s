@@ -20,13 +20,13 @@ prec:
     .byte   0b10100111
     .org    prec + '&'
     .byte   0b00100100
-    .org    prec + '*'           # emits 42 zero bytes
-    .byte   0b00100010           # emits one 02 byte
-    .org    prec + '+'           # already there, does nothing
-    .byte   0b00100001           # emits one 01 byte
-    .org    prec + '-'           # emits one zero byte
-    .byte   0b01100001           # emits one 01 byte
-    .org    prec + '/'           # ....
+    .org    prec + '*'
+    .byte   0b00100010
+    .org    prec + '+'
+    .byte   0b00100001
+    .org    prec + '-'
+    .byte   0b01100001
+    .org    prec + '/'
     .byte   0b00100010
     .org    prec + '^'
     .byte   0b00100010
